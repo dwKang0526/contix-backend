@@ -1,0 +1,22 @@
+# 로컬 개발 환경 설정 (docker-compose.yml의 PostgreSQL 컨테이너 기준)
+# .gitignore에 포함되지 않음 — 민감 정보 없는 로컬 전용 설정
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/contix
+    username: contix
+    password: contix
+
+  jpa:
+    show-sql: true              # 로컬에서만 SQL 출력
+
+jwt:
+  secret: local-dev-secret-key-must-be-at-least-256-bits-long-for-hs256
+
+slack:
+  signing-secret: local-slack-signing-secret
+  bot-token: local-slack-bot-token
+
+logging:
+  level:
+    com.contixlab: DEBUG
+    org.hibernate.SQL: DEBUG
