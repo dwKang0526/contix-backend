@@ -1,4 +1,4 @@
-package com.contixlab.contix.domain;
+package com.contixlab.contix.domain.timeline;
 
 /**
  * 타임라인 이벤트 타입.

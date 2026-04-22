@@ -2,8 +2,12 @@
 target/
 *.class
 
-# Maven
-.mvn/wrapper/maven-wrapper.jar
+# Gradle
+.gradle/
+build/
+
+# Maven (삭제됨 - Gradle로 전환)
+.mvn/
 
 # IDE
 .idea/

@@ -1,6 +1,6 @@
 package com.contixlab.contix.adapter.slack;
 
-import com.contixlab.contix.domain.NormalizedEvent;
+import com.contixlab.contix.domain.timeline.NormalizedEvent;
 import com.contixlab.contix.domain.timeline.RawAdapterEvent;
 import com.contixlab.contix.domain.timeline.RawWebhookPayload;
 import com.contixlab.contix.engine.GroupingEngine;

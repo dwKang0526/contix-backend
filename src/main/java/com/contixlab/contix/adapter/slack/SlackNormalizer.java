@@ -1,9 +1,11 @@
 package com.contixlab.contix.adapter.slack;
 
-import com.contixlab.contix.domain.*;
+import com.contixlab.contix.domain.timeline.EventType;
+import com.contixlab.contix.domain.timeline.GroupingHint;
+import com.contixlab.contix.domain.timeline.NormalizedEvent;
+import com.contixlab.contix.domain.timeline.RawAdapterEvent;
 import org.springframework.stereotype.Component;
 
-import java.time.Instant;
 import java.util.List;
 import java.util.Map;
 

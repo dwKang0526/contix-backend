@@ -1,4 +1,4 @@
-package com.contixlab.contix.domain;
+package com.contixlab.contix.domain.timeline;
 
 import java.time.Instant;
 import java.util.Map;
